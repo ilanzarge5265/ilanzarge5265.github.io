@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Personal projects</title>
+<meta name="claude:search" content="An engineering project portfolio covering robotics, computer vision, factory simulation, CAD and software projects. Visitors scroll through project write-ups with photos, a demo video, tools used and status, plus a short list of other projects in progress, and can open images full size. A clean, minimal light grey page like a personal portfolio website.">
+<meta name="description" content="Ilan Zarge's engineering project portfolio: robotics, computer vision, automation and design.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@700;800&family=Red+Hat+Text:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="home" href="index.html"><b>Ilan Zarge</b></a>
+    <div class="tabs"><a class="on" href="personal.html">Personal</a><a href="school.html">School</a></div>
+    <div class="scroll">
+      <a href="#time-study">Time study</a>
+      <a href="#supermarket">Supermarket</a>
+      <a href="#quadruped">Quadruped</a>
+      <a href="#mini-golf">Mini golf</a>
+      <a href="#autolister">Autolister</a>
+      <a href="#card-games">Card games</a>
+      <a href="#more">More</a>
+    </div>
+  </div>
+</nav>
+
+<header class="band">
+  <div class="wrap">
+    <h1>Ilan Zarge</h1>
+    <p>Personal projects</p>
+  </div>
+</header>
+
+<main>
+
+<section class="proj band" id="time-study">
+  <div class="wrap">
+    <div class="text">
+      <div class="meta"><span class="status">In progress</span> Computer vision · Industrial engineering</div>
+      <h2>AI automated time study</h2>
+      <ul class="chips"><li>YOLO</li><li>Pose estimation</li><li>Python</li><li>Custom model training</li></ul>
+      <ul class="pts">
+        <li>Built an AI-powered time study system using an elevated webcam, YOLO for object detection and a pose estimation model to track people in real time.</li>
+        <li>Made it fully customizable: users draw their own zones on the camera feed, define custom routes and record their own actions or poses to train a model on.</li>
+      </ul>
+      <p>After talking with people in the industry, I realized time studies were still commonly taken by hand, so I set out to automate them. As people move through the zones, the system tracks their path, logs time within each zone and identifies custom-trained actions, compiling everything into a report.</p>
+      <h3>Next up</h3>
+      <ul class="next"><li>Live interactive dashboard</li><li>Remembering people (employees) across different studies</li></ul>
+    </div>
+    <div class="gal">
+      <button class="wide ws" data-full="images/timestudy-2.jpg"><img src="images/timestudy-2.jpg" alt="Time study system screenshot" loading="lazy"></button>
+      <button class="sq" data-full="images/timestudy-3.jpg"><img src="images/timestudy-3.jpg" alt="Time study system screenshot" loading="lazy"></button>
+      <button class="sq" data-full="images/timestudy-4.jpg"><img src="images/timestudy-4.jpg" alt="Time study report" loading="lazy"></button>
+    </div>
+  </div>
+</section>
+
+<section class="proj band" id="supermarket">
+  <div class="wrap">
+    <div class="text">
+      <div class="meta">Manufacturing systems · Simulation</div>
+      <h2>Automated supermarket</h2>
+      <ul class="chips"><li>Plant Layout Design</li><li>Factory Flow</li><li>KPI analysis</li></ul>
+      <ul class="pts">
+        <li>Designed an original facility layout in Plant Layout Design, positioning equipment, workstations and resources in a 3D environment.</li>
+        <li>Simulated production flow in Factory Flow to find bottlenecks and analyze KPIs: utilization, cycle time and throughput.</li>
+      </ul>
+      <p>The supermarket runs on a back-of-house fulfillment system: robotic arms pick items from storage shelves based on customer orders and load them onto a conveyor, which carries them to an unloading dock for pickup. I simulated the full cycle, from order to robotic picking to conveyor delivery, and optimized the layout to cut congestion and the wait between order and pickup.</p>
+    </div>
+    <div class="gal">
+      <button class="wide ws" data-full="images/supermarket-2.jpg"><img src="images/supermarket-2.jpg" alt="3D layout of the automated supermarket" loading="lazy"></button>
+      <button class="wide ws" data-full="images/supermarket-1.jpg"><img src="images/supermarket-1.jpg" alt="Factory Flow simulation of the supermarket" loading="lazy"></button>
+    </div>
+  </div>
+</section>
+
+<section class="proj band" id="quadruped">
+  <div class="wrap">
+    <div class="text">
+      <div class="meta">Robotics · Autonomy</div>
+      <h2>Quadruped search robot</h2>
+      <ul class="chips"><li>Go2 Pro</li><li>ROS2</li><li>LiDAR SLAM</li><li>A* planning</li><li>PTZ camera</li><li>YOLO</li></ul>
+      <ul class="pts">
+        <li>Integrated the Unitree Go2 Pro SDK with ROS2 and used LiDAR-based SLAM to map the 3D geometry of indoor spaces.</li>
+        <li>Mounted and integrated a PTZ camera, using YOLO for object detection.</li>
+      </ul>
+      <p>An autonomous search-and-report robot. It maps its environment with SLAM and navigates with a custom Python path planner (point cloud processing with A*). Given a missing object, it searches the mapped space with the PTZ camera, and once it finds it, reports back and leads the user straight to it.</p>
+      <div class="sub">
+        <h3>Also: robotic arm with vision</h3>
+        <p>Explored computer vision and inverse kinematics on a Trossen WidowX-250 6-DOF arm with an Intel RealSense camera. I reprogrammed the arm, built a teleoperation script with preset poses, then added RealSense-based object detection so it could identify and respond to objects around it.</p>
+      </div>
+    </div>
+    <div class="gal">
+      <button class="sq" data-full="images/robot-1.jpg"><img src="images/robot-1.jpg" alt="Quadruped robot with mounted camera" loading="lazy"></button>
+      <video class="vid" controls preload="metadata" playsinline poster="images/robot-demo-poster.jpg">
+        <source src="images/robot-demo.mp4" type="video/mp4">
+      </video>
+    </div>
+  </div>
+</section>
+
+<section class="proj band" id="mini-golf">
+  <div class="wrap">
+    <div class="text">
+      <div class="meta">Mechanical design · Fabrication</div>
+      <h2>Modular mini golf</h2>
+      <ul class="chips"><li>CAD</li><li>Woodworking</li><li>Mechanism design</li></ul>
+      <ul class="pts">
+        <li>Designed and built modular mini golf tiles using CAD and woodworking, including a custom connecting mechanism that joins tiles together.</li>
+      </ul>
+      <p>I wanted to play mini golf at home but didn't have room for a full course. I wanted a straight green for practice, and also the freedom to make new courses whenever I liked, so I designed tiles that connect in as many layouts as I want.</p>
+    </div>
+    <div class="gal">
+      <button class="tall" data-full="images/golf-1.jpg"><img src="images/golf-1.jpg" alt="Modular mini golf tiles" loading="lazy"></button>
+      <button class="tall" data-full="images/golf-2.jpg"><img src="images/golf-2.jpg" alt="Modular mini golf course layout" loading="lazy"></button>
+    </div>
+  </div>
+</section>
+
+<section class="proj band solo" id="autolister">
+  <div class="wrap">
+    <div class="text">
+      <div class="meta"><span class="status">In progress</span> Automation · AI workflows</div>
+      <h2>Wholesale autolister &amp; manager</h2>
+      <ul class="chips"><li>Claude</li><li>Workflow automation</li></ul>
+      <ul class="pts">
+        <li>Uses Claude to automate creating and managing wholesale eBay listings.</li>
+      </ul>
+      <p>Powered by Claude, this tool handles our eBay wholesale business end to end. It creates wholesale listings in bulk and converts existing single-item listings into wholesale ones. It also manages every listing, lowering prices on items that aren't selling. When an order comes in, it marks the item as sold and follows up with the customer automatically.</p>
+    </div>
+  </div>
+</section>
+
+<section class="proj band" id="card-games">
+  <div class="wrap">
+    <div class="text">
+      <div class="meta"><span class="status">In progress</span> Software · Web app</div>
+      <h2>Card game database</h2>
+      <ul class="chips"><li>Web app</li><li>Game bots</li><li>Database</li></ul>
+      <ul class="pts">
+        <li>A searchable database of card games, playable against bots.</li>
+        <li>Visual, step-by-step instructions for each game.</li>
+        <li>Toggleable house rules.</li>
+      </ul>
+      <h3>Next up</h3>
+      <ul class="next"><li>Online multiplayer</li><li>AI-powered bots</li><li>More games</li></ul>
+    </div>
+    <div class="gal">
+      <button class="wide ws" data-full="images/cards-0.png"><img src="images/cards-0.png" alt="Card game database browse page with filters and game cards" loading="lazy"></button>
+      <button class="ws" data-full="images/cards-1.png"><img src="images/cards-1.png" alt="Visual instructions for Go Fish" loading="lazy"></button>
+      <button class="ws" data-full="images/cards-2.png"><img src="images/cards-2.png" alt="Game table playing against bots" loading="lazy"></button>
+    </div>
+  </div>
+</section>
+
+<section class="band more" id="more">
+  <div class="wrap">
+    <h2>Also in progress</h2>
+    <div class="row">
+      <div><h3>Platformer mobile game</h3><span class="status">In progress</span></div>
+      <p>A side-scroller where the scroll direction keeps switching while the player collects coins.</p>
+    </div>
+    <div class="row">
+      <div><h3>Prediction betting app for friends</h3><span class="status">In progress</span></div>
+      <p>An app for making friendly predictions and bets with your friends on what other friends will do.</p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="band">
+  <div class="wrap">
+    <div><b>Ilan Zarge</b>Engineering project portfolio</div>
+    <div>Updated December 2026</div>
+  </div>
+</footer>
+
+<dialog id="lb"><button id="lbx" aria-label="Close">×</button><img id="lbi" alt=""></dialog>
+
+<script>
+{
+  const lb=document.getElementById('lb'),img=document.getElementById('lbi');
+  document.querySelectorAll('.gal button').forEach(b=>b.addEventListener('click',()=>{
+    img.src=b.dataset.full;img.alt=b.querySelector('img').alt;
+    try{lb.showModal()}catch(e){window.location.href=b.dataset.full}
+  }));
+  document.getElementById('lbx').addEventListener('click',()=>lb.close());
+  lb.addEventListener('click',e=>{if(e.target===lb)lb.close()});
+}
+</script>
+</body>
+</html>

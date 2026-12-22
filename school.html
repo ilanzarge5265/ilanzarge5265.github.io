@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>School projects</title>
+<meta name="claude:search" content="School engineering projects from an engineering portfolio: a queuing theory analysis of a campus coffee truck, a house designed in AutoCAD and Revit with more AutoCAD drawings, and a student stress survey with live statistics, shown with a screenshot of the survey dial. Each project has a write-up, tools used, results shown as before-and-after bars, and screenshots of a 3D simulation and a mobile ordering app mock-up. A clean, minimal light grey page.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@700;800&family=Red+Hat+Text:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+.sb{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1fr);gap:12px;align-items:start}
+.sb button{aspect-ratio:auto}
+.res{margin-top:26px}
+.proj .wrap.eg{display:block;margin-top:clamp(24px,3vw,40px)}
+.eg h3{font-size:18px;margin:0 0 12px}
+.egal{grid-template-columns:minmax(0,1.8fr) minmax(0,1.14fr) minmax(0,.93fr);align-items:center}
+.egal button{background:#fff;border:1px solid var(--line)}
+@media(max-width:760px){.egal{grid-template-columns:minmax(0,1fr)}}
+#stress-survey .bars{gap:10px}
+#stress-survey .bars .r{grid-template-columns:10.5em minmax(0,1fr) 2.6em}
+#stress-survey .bars .n{grid-column:auto;text-align:right}
+.btn{display:inline-flex;align-items:center;gap:8px;margin-top:8px;padding:10px 16px;border-radius:99px;background:var(--ink);color:#fff;text-decoration:none;font-weight:600;font-size:15px}
+.btn:hover,.btn:focus-visible{background:var(--mag)}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="home" href="index.html"><b>Ilan Zarge</b></a>
+    <div class="tabs"><a href="personal.html">Personal</a><a class="on" href="school.html">School</a></div>
+    <div class="scroll">
+      <a href="#starbucks-queue">Starbucks queue</a>
+      <a href="#house-design">House design</a>
+      <a href="#stress-survey">Stress survey</a>
+    </div>
+  </div>
+</nav>
+
+<header class="band">
+  <div class="wrap">
+    <h1>Ilan Zarge</h1>
+    <p>School projects</p>
+  </div>
+</header>
+
+<main>
+
+<section class="proj band" id="starbucks-queue">
+  <div class="wrap">
+    <div class="text">
+      <div class="meta">Rutgers · Probabilistic Models in Operations Research · Team of 5</div>
+      <h2>Starbucks truck queue analysis</h2>
+      <ul class="chips"><li>Queuing theory</li><li>Excel</li><li>Cost modeling</li><li>3D simulation</li></ul>
+      <ul class="pts">
+        <li>Measured arrivals, service times and waits at the Rutgers Starbucks truck on Busch, College Ave and Livingston, and fit the best queuing model to each campus.</li>
+        <li>Found College Ave and Livingston running at 92–95% utilization, where students' waiting time cost 2.4 to 5.4 times as much as the whole crew.</li>
+        <li>Compared five fixes by total cost per hour (staff plus customers' time): an extra worker, training with an assembly line, a self-order kiosk, mobile ordering and cutting a worker.</li>
+        <li>Built a 3D simulation of the College Ave truck with live λ, μ and line stats, plus a mobile-ordering app mock-up with pickup time slots around class changes.</li>
+      </ul>
+      <p>We recommended training, a kiosk and mobile ordering at every campus, plus a 5th worker at Livingston. Together they cost about $4 per operating hour and cut total hourly cost by 13% at Busch, 58% at College Ave and 76% at Livingston.</p>
+      <a class="btn" href="report.html">Read the one-page report</a>
+    </div>
+    <div>
+      <div class="gal sb">
+        <button data-full="images/starbucks-sim.jpg"><img src="images/starbucks-sim.jpg" alt="3D simulation of students lining up at the coffee truck on College Ave" loading="lazy"></button>
+        <button data-full="images/starbucks-app.jpg"><img src="images/starbucks-app.jpg" alt="Mobile app mock-up for choosing a pickup time slot" loading="lazy"></button>
+      </div>
+      <p class="note">App screen is a class concept mock-up, not affiliated with Starbucks.</p>
+      <div class="res">
+        <h3>Time in system, before → after (minutes)</h3>
+        <div class="bars">
+          <div class="r"><span>Busch</span><div class="t"><i style="width:12.3%"></i><b style="width:6.9%"></b></div><div class="n">2.74 → <strong>1.54</strong></div></div>
+          <div class="r"><span>College Ave</span><div class="t"><i style="width:67.7%"></i><b style="width:15.2%"></b></div><div class="n">15.12 → <strong>3.39</strong></div></div>
+          <div class="r"><span>Livingston</span><div class="t"><i style="width:100%"></i><b style="width:7.3%"></b></div><div class="n">22.34 → <strong>1.62</strong></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="proj band" id="house-design">
+  <div class="wrap">
+    <div class="text">
+      <div class="meta">Rutgers · Engineering Graphics</div>
+      <h2>House design in AutoCAD and Revit</h2>
+      <ul class="chips"><li>AutoCAD</li><li>Revit</li><li>Floor plans</li><li>3D modeling</li></ul>
+      <ul class="pts">
+        <li>Drafted the floor plan of a house in AutoCAD.</li>
+        <li>Took the plan into Revit and built the house as a full 3D model.</li>
+        <li>Midterm drawings: orthographic and auxiliary views, section views (A-A′ and B-B′), an isometric view and a fully dimensioned bracket.</li>
+      </ul>
+      <p>The project took a house from a 2D drawing to a 3D building. AutoCAD was used for precise drafting of the layout, and Revit turned that layout into a model that can be viewed from any angle.</p>
+    </div>
+    <div class="gal">
+      <button class="wide" data-full="images/house-floor-plan.png" style="background:#fff"><img src="images/house-floor-plan.png" alt="AutoCAD floor plan of the house with rooms, doors, windows and a front porch" loading="lazy"></button>
+      <button class="wide" data-full="images/house-revit.jpg"><img src="images/house-revit.jpg" alt="Realistic 3D Revit model of the house with a green hip roof and a front porch" loading="lazy"></button>
+    </div>
+  </div>
+  <div class="wrap eg">
+    <h3>More AutoCAD drawings</h3>
+    <div class="gal egal">
+      <button data-full="images/eg-views.png"><img src="images/eg-views.png" alt="Orthographic top, front and side views with an auxiliary view, and section views A-A′ and B-B′" loading="lazy"></button>
+      <button data-full="images/eg-isometric.png"><img src="images/eg-isometric.png" alt="Dimensioned isometric view of the part" loading="lazy"></button>
+      <button data-full="images/eg-bracket.png"><img src="images/eg-bracket.png" alt="Fully dimensioned bracket drawing" loading="lazy"></button>
+    </div>
+  </div>
+</section>
+
+<section class="proj band" id="stress-survey">
+  <div class="wrap">
+    <div class="text">
+      <div class="meta">Rutgers · Statistics · Survey research</div>
+      <h2>Student stress survey</h2>
+      <ul class="chips"><li>Survey design</li><li>Google Apps Script</li><li>Google Sheets</li><li>Descriptive statistics</li></ul>
+      <ul class="pts">
+        <li>Designed a 10-question survey measuring where academic stress comes from, each answered on a 0–100 dial, and collected 195 responses across five Rutgers schools.</li>
+        <li>Built it as a web app with Google Apps Script that saves every answer to a Google Sheet.</li>
+        <li>After submitting, each student gets live results: an overall stress score, their rank on every question against all students and their own school, and radar charts comparing them with the averages.</li>
+      </ul>
+      <p>The average stress score was 58.3 out of 100. Several deadlines landing close together was the top source of stress (71.4), followed by searching for internships and jobs (67.4). Business (RBS) and engineering (SOE) students felt the internship search most, at 84 and 78, while Arts and Sciences (SAS) students rated close deadlines highest, at 79. Worry about AI taking jobs ranked last overall (44.4).</p>
+    </div>
+    <div>
+      <div class="gal" style="grid-template-columns:minmax(0,1fr)">
+        <button data-full="images/stress-survey.jpg"><img src="images/stress-survey.jpg" alt="Survey screen with the school picker and the first question's 0 to 100 stress dial" loading="lazy"></button>
+      </div>
+      <div class="res">
+        <h3>Average stress by source (0–100, 195 students)</h3>
+        <div class="bars">
+          <div class="r"><span>Close deadlines</span><div class="t"><b style="width:71.4%"></b></div><div class="n"><strong>71.4</strong></div></div>
+          <div class="r"><span>Internships &amp; jobs</span><div class="t"><b style="width:67.4%"></b></div><div class="n"><strong>67.4</strong></div></div>
+          <div class="r"><span>Grade pressure</span><div class="t"><b style="width:64.6%"></b></div><div class="n"><strong>64.6</strong></div></div>
+          <div class="r"><span>Tests &amp; exams</span><div class="t"><b style="width:64.2%"></b></div><div class="n"><strong>64.2</strong></div></div>
+          <div class="r"><span>Course pace</span><div class="t"><b style="width:58.3%"></b></div><div class="n"><strong>58.3</strong></div></div>
+          <div class="r"><span>Keeping up with peers</span><div class="t"><b style="width:56.8%"></b></div><div class="n"><strong>56.8</strong></div></div>
+          <div class="r"><span>Homework</span><div class="t"><b style="width:56.7%"></b></div><div class="n"><strong>56.7</strong></div></div>
+          <div class="r"><span>Major assignments</span><div class="t"><b style="width:53.7%"></b></div><div class="n"><strong>53.7</strong></div></div>
+          <div class="r"><span>Extracurriculars</span><div class="t"><b style="width:45.5%"></b></div><div class="n"><strong>45.5</strong></div></div>
+          <div class="r"><span>AI &amp; jobs</span><div class="t"><b style="width:44.4%"></b></div><div class="n"><strong>44.4</strong></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="band">
+  <div class="wrap">
+    <div><b>Ilan Zarge</b>Engineering project portfolio</div>
+    <div>Updated December 2026</div>
+  </div>
+</footer>
+
+<dialog id="lb"><button id="lbx" aria-label="Close">×</button><img id="lbi" alt=""></dialog>
+
+<script>
+{
+  const lb=document.getElementById('lb'),img=document.getElementById('lbi');
+  document.querySelectorAll('.gal button').forEach(b=>b.addEventListener('click',()=>{
+    img.src=b.dataset.full;img.alt=b.querySelector('img').alt;
+    try{lb.showModal()}catch(e){window.location.href=b.dataset.full}
+  }));
+  document.getElementById('lbx').addEventListener('click',()=>lb.close());
+  lb.addEventListener('click',e=>{if(e.target===lb)lb.close()});
+}
+</script>
+</body>
+</html>

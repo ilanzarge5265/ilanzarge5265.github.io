@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ilan Zarge portfolio</title>
+<meta name="claude:search" content="Landing page of an engineering project portfolio. It splits into two columns, personal projects and school projects, each listing its projects as links that open the full write-up. A clean, minimal light grey page like a personal portfolio home page.">
+<meta name="description" content="Ilan Zarge's engineering project portfolio: personal and school projects.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@700;800&family=Red+Hat+Text:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+.split{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,3vw,32px)}
+.side{background:#fff;border:1px solid var(--line);border-radius:14px;padding:clamp(20px,3vw,32px)}
+.side h2{font-size:clamp(26px,3vw,34px)}
+.side h2 a{text-decoration:none}
+.side h2 a:hover,.side h2 a:focus-visible{color:var(--magtext)}
+.side .sub2{color:var(--soft);margin:6px 0 18px;font-size:15px}
+.side ul{list-style:none;padding:0;margin:0}
+.side li a{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:12px 0;border-top:1px solid var(--line);text-decoration:none}
+.side li a:hover span:first-child,.side li a:focus-visible span:first-child{color:var(--magtext)}
+.side li a span:last-child{color:var(--soft);font-size:14px;text-align:right}
+.all{display:inline-block;margin-top:18px;font-weight:600;color:var(--magtext);text-decoration:none}
+.all:hover{text-decoration:underline}
+@media(max-width:760px){.split{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+
+<header class="band">
+  <div class="wrap">
+    <h1>Ilan Zarge</h1>
+    <p>Engineering project portfolio</p>
+  </div>
+</header>
+
+<main class="band">
+  <div class="wrap split">
+    <section class="side">
+      <h2><a href="personal.html">Personal projects</a></h2>
+      <p class="sub2">Things I've built on my own time.</p>
+      <ul>
+        <li><a href="personal.html#time-study"><span>AI automated time study</span><span>Computer vision</span></a></li>
+        <li><a href="personal.html#supermarket"><span>Automated supermarket</span><span>Simulation</span></a></li>
+        <li><a href="personal.html#quadruped"><span>Quadruped search robot</span><span>Robotics</span></a></li>
+        <li><a href="personal.html#mini-golf"><span>Modular mini golf</span><span>Design · Fabrication</span></a></li>
+        <li><a href="personal.html#autolister"><span>Wholesale autolister &amp; manager</span><span>Automation</span></a></li>
+        <li><a href="personal.html#card-games"><span>Card game database</span><span>Software</span></a></li>
+        <li><a href="personal.html#more"><span>Platformer game, prediction app</span><span>In progress</span></a></li>
+      </ul>
+      <a class="all" href="personal.html">See all personal projects →</a>
+    </section>
+    <section class="side">
+      <h2><a href="school.html">School projects</a></h2>
+      <p class="sub2">Coursework and team projects at Rutgers.</p>
+      <ul>
+        <li><a href="school.html#starbucks-queue"><span>Starbucks truck queue analysis</span><span>Operations research</span></a></li>
+        <li><a href="school.html#house-design"><span>House design in AutoCAD and Revit</span><span>CAD</span></a></li>
+        <li><a href="school.html#stress-survey"><span>Student stress survey</span><span>Statistics</span></a></li>
+      </ul>
+      <a class="all" href="school.html">See all school projects →</a>
+    </section>
+  </div>
+</main>
+
+<footer class="band">
+  <div class="wrap">
+    <div><b>Ilan Zarge</b>Engineering project portfolio</div>
+    <div>Updated December 2026</div>
+  </div>
+</footer>
+
+</body>
+</html>
